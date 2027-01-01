@@ -1,0 +1,19 @@
+.container {
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: green;
+}
+
+pre {
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
